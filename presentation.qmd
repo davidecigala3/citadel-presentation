@@ -1,0 +1,475 @@
+---
+title: "CITADEL"
+subtitle: "THE FUTURE OF PERSONAL SECURITY"
+author: "Davide Cigala"
+format:
+  revealjs:
+    theme: dark
+    css: styles.css
+    slide-number: true
+    progress: true
+    transition: fade
+    navigation-mode: linear
+    width: 1280
+    height: 720
+    center: false
+    controls: true
+    footer: "CITADEL | Technical Presentation"
+---
+
+## 01. PROJECT OVERVIEW
+
+**A SMARTER WAY TO PROTECT WHAT MATTERS.**
+
+CITADEL is a smart backpack concept designed to combine personal security, innovative technology and everyday functionality.
+
+The project explores how technology can improve the way people carry and protect their everyday essentials.
+
+**Project focus**
+
+- Personal security
+- Smart technology
+- Functional design
+- Everyday mobility
+
+---
+
+## 02. THE PROBLEM
+
+**SECURITY IN EVERYDAY MOBILITY**
+
+People carry valuable objects and personal information every day, often using traditional backpacks that offer limited integrated protection.
+
+CITADEL addresses four everyday needs:
+
+- Protection against unauthorized access.
+- Greater protection against theft.
+- Security for contactless cards and personal data.
+- Convenient access to device charging.
+
+**The opportunity:** rethink the traditional backpack through technology and functional design.
+
+---
+
+## 03. THE CITADEL CONCEPT
+
+**MORE THAN A BACKPACK. A PERSONAL SECURITY COMPANION.**
+
+CITADEL combines the practical function of a traditional backpack with a set of integrated smart-security features.
+
+**Core value proposition**
+
+- Security: protecting personal belongings.
+- Technology: integrating smart functions into everyday accessories.
+- Functionality: making daily journeys more convenient.
+- Design: combining a modern aesthetic with practical use.
+
+**Brand slogan:** YOUR WORLD. YOUR SECURITY.
+
+::: {.columns}
+
+::: {.column width="50%"}
+![CITADEL concept](images/citadel-philosophy.jpg){.concept-image}
+:::
+
+::: {.column width="50%"}
+![CITADEL backpack in use](images/citadel-target.jpg){.concept-image}
+:::
+
+:::
+
+---
+
+## 04. SMART TECHNOLOGY & FEATURES
+
+**FOUR FEATURES. ONE SECURITY VISION.**
+
+**01 — SMART LOCK**
+
+Fingerprint access designed to prevent unauthorized access.
+
+**02 — ANTI-THEFT SYSTEM**
+
+Integrated security cable and anti-theft protection.
+
+**03 — DATA PROTECTION**
+
+RFID-blocking pockets designed to protect cards and personal information.
+
+**04 — INTEGRATED POWER**
+
+USB-C connection and integrated power bank for charging devices.
+
+---
+
+## 05. THE CITADEL COLLECTION
+
+**TWO SIZES. ONE VISION.**
+
+The collection includes two versions designed for different everyday needs.
+
+::: {.columns}
+
+::: {.column width="50%"}
+**CITADEL SMALL — €89.90**
+
+Compact Edition
+
+- Compact dimensions.
+- Practical everyday organization.
+- Designed for essential belongings.
+:::
+
+::: {.column width="50%"}
+**CITADEL LARGE — €119.90**
+
+Premium Edition
+
+- Greater storage capacity.
+- Intelligent organization.
+- Maximum functionality.
+:::
+
+:::
+
+Both models share the same focus on security, technology and design.
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+![CITADEL Small backpack](images/citadel-small.jpg){.product-image}
+:::
+
+::: {.column width="50%"}
+
+![CITADEL Large backpack](images/citadel-large.jpg){.product-image}
+:::
+
+:::
+
+---
+
+## 06. BRAND IDENTITY & POSITIONING
+
+**MODERN DESIGN. SMART PROTECTION.**
+
+CITADEL communicates through a contemporary and technology-oriented visual identity.
+
+**Visual identity**
+
+- Brand name: CITADEL.
+- Typography: Inter.
+- Main background: dark navy (#080f20).
+- Secondary background: dark blue (#0c1730).
+- Accent colour: purple (#8b5cf6).
+- Light text: white and light blue-grey.
+
+**Positioning**
+
+A technology-oriented backpack concept for people who value security, functionality and contemporary design.
+
+---
+
+## 07. WEBSITE STRUCTURE {.website-structure}
+
+**A SINGLE-PAGE WEBSITE WITH FIVE MAIN SECTIONS**
+
+::: {.columns}
+
+::: {.column width="55%"}
+
+**HOME**
+
+Introduces the brand and its main value proposition.
+
+**TECHNOLOGY**
+
+Presents the four smart-security features.
+
+**COLLECTION**
+
+Displays the Small and Large backpack models.
+
+**OUR STORY**
+
+Explains the brand philosophy and project vision.
+
+**CONTACT**
+
+Provides a contact form for user enquiries.
+
+The navigation menu allows users to move directly between the sections.
+
+:::
+
+::: {.column width="45%"}
+
+![CITADEL website preview](images/citadel-website.jpg){width="100%"}
+
+:::
+
+:::
+
+---
+
+## 08. DEVELOPMENT ENVIRONMENT & ARCHITECTURE
+
+**FROM CONCEPT TO FUNCTIONAL WEBSITE**
+
+The website was developed using Visual Studio Code and three main web technologies.
+
+**PROJECT FILE STRUCTURE**
+
+- `index.html` — website structure and content.
+- `style.css` — visual design and responsive layout.
+- `script.js` — interactive behaviour and dynamic functions.
+
+**Additional resources**
+
+- Product and background images.
+- Google Fonts integration.
+- HTML, CSS and JavaScript files linked together.
+
+**TECHNOLOGICAL ARCHITECTURE**
+
+HTML defines the structure, CSS controls the presentation, and JavaScript manages interactive behaviour.
+
+---
+
+## 09. HTML — BUILDING THE STRUCTURE
+
+**HTML: THE FOUNDATION OF THE WEBSITE**
+
+HTML (HyperText Markup Language) defines the structure and organization of the website.
+
+**The main elements used include:**
+
+::: {.columns}
+
+::: {.column width="50%"}
+- `<header>` — navigation area.
+- `<nav>` — website navigation.
+- `<main>` — main page content.
+- `<section>` — individual website sections.
+:::
+
+::: {.column width="50%"}
+- `<article>` — feature and product cards.
+- `<form>` — contact form.
+- `<footer>` — final website information.
+:::
+
+:::
+
+**Semantic structure**
+
+The website uses semantic HTML elements to organize content into clearly identifiable sections.
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+![HTML document structure](images/html-structure.png){.code-image}
+:::
+
+::: {.column width="50%"}
+
+![HTML navigation and semantic structure](images/html-navigation.png){.code-image}
+:::
+
+:::
+
+---
+
+## 10. CSS — DESIGNING THE EXPERIENCE
+
+**CSS: VISUAL IDENTITY & RESPONSIVE DESIGN**
+
+CSS (Cascading Style Sheets) controls the appearance and layout of the website.
+
+**Main techniques used:**
+
+::: {.columns}
+
+::: {.column width="50%"}
+- Flexbox for navigation and alignment.
+- CSS Grid for feature cards and product layouts.
+- Custom colours and typography.
+:::
+
+::: {.column width="50%"}
+- Hover effects and transitions.
+- Responsive media queries.
+:::
+
+:::
+
+**DESIGN OBJECTIVE**
+
+Create a consistent visual experience combining dark backgrounds, purple accents, modern typography and clear content hierarchy.
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+![CSS layout and visual identity](images/css-layout.png){.code-image}
+:::
+
+::: {.column width="50%"}
+
+![CSS responsive design](images/css-responsive.png){.code-image}
+:::
+
+:::
+
+---
+
+## 11. JAVASCRIPT — INTERACTIVE FUNCTIONS {.code-slide}
+
+**JAVASCRIPT: MAKING THE WEBSITE INTERACTIVE**
+
+JavaScript manages the website's interactive and dynamic elements.
+
+Three main functions were implemented:
+
+**01 — MOBILE NAVIGATION**
+
+Opens and closes the navigation menu and updates its accessibility state.
+
+**02 — AUTOMATIC YEAR**
+
+Dynamically updates the copyright year in the footer.
+
+**03 — CONTACT FORM**
+
+Checks the email format, displays feedback messages and resets the form after successful client-side validation.
+
+JavaScript connects user actions with the corresponding website behaviour.
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+![JavaScript mobile navigation](images/js-navigation.png){width="100%"}
+:::
+
+::: {.column width="50%"}
+
+![JavaScript contact form](images/js-form.png){width="100%"}
+:::
+
+:::
+
+---
+
+## 12. RESPONSIVE DESIGN & USER EXPERIENCE
+
+**ONE WEBSITE. DIFFERENT SCREEN SIZES.**
+
+The website uses responsive CSS rules to adapt its layout to different devices.
+
+**DESKTOP EXPERIENCE**
+
+- Horizontal navigation menu.
+- Four-column technology feature layout.
+- Two-column product collection.
+- Two-column brand story section.
+
+**MOBILE EXPERIENCE**
+
+- Collapsible navigation menu.
+- Responsive feature cards.
+- Single-column product layout.
+- Adapted spacing and typography.
+
+Media queries at 800px and 550px help reorganize the layout for smaller screens.
+
+---
+
+## 13. CONTACT FORM & FUNCTIONALITY
+
+**A SIMPLE INTERACTIVE CONTACT EXPERIENCE**
+
+The contact section allows visitors to enter:
+
+- Name.
+- Email address.
+- Message.
+
+JavaScript handles the form submission on the client side.
+
+**VALIDATION PROCESS**
+
+1. The user completes the required fields.
+2. JavaScript checks the email format.
+3. Feedback is displayed according to the validation result.
+4. The form is reset after successful client-side validation.
+
+**TECHNICAL LIMITATION**
+
+The current implementation is front-end only. It does not include a backend or an external email service, so messages are not actually transmitted to a server.
+
+---
+
+## 14. DIGITAL PRESENCE & FUTURE DEVELOPMENT {.digital-presence}
+
+**FROM WEBSITE TO DIGITAL BRAND ECOSYSTEM**
+
+The current website provides the foundation for a broader digital presence.
+
+::: {.columns}
+
+::: {.column width="55%"}
+
+**POTENTIAL COMMUNICATION CHANNELS**
+
+- Instagram: product visuals and brand storytelling.
+- TikTok: short-form product demonstrations.
+- YouTube: product presentations and tutorials.
+- Email marketing: updates and customer communication.
+
+**POTENTIAL TECHNICAL DEVELOPMENTS**
+
+- Backend integration for real contact submissions.
+- E-commerce functionality and online payments.
+- Product customization.
+- Dedicated customer support.
+- Further development of smart-security features.
+
+:::
+
+::: {.column width="45%"}
+
+![CITADEL social media presence](images/citadel-social.jpg){width="100%"}
+
+:::
+
+:::
+
+These are future proposals, not functionalities currently implemented.
+
+---
+
+## 15. LESSONS LEARNT & CONCLUSION
+
+**FROM AN IDEA TO A DIGITAL PROJECT**
+
+Developing CITADEL provided an opportunity to combine creative thinking with practical web development.
+
+**KEY LEARNINGS**
+
+- Understanding the relationship between HTML, CSS and JavaScript.
+- Organizing a website through semantic HTML.
+- Applying CSS for visual consistency and responsive layouts.
+- Implementing interactive functions with JavaScript.
+- Connecting different files into a working website.
+- Translating a brand concept into a digital experience.
+
+**FINAL THOUGHT**
+
+CITADEL demonstrates how technology, security and design can come together in a single digital project.
+
+**YOUR WORLD. YOUR SECURITY.**
+
+THANK YOU.

@@ -1,0 +1,194 @@
+
+/* ==================================
+   CITADEL PRESENTATION
+   ================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* GENERAL STYLE */
+
+.reveal {
+    font-family: 'Inter', sans-serif;
+    background: #080f20;
+    color: #ffffff;
+}
+
+/* HEADINGS */
+
+.reveal h1 {
+    font-size: 1.65em;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.reveal h2 {
+    font-size: 1.05em;
+    font-weight: 700;
+    color: #a78bfa;
+}
+
+.reveal h3 {
+    font-size: 0.85em;
+    font-weight: 700;
+    color: #a78bfa;
+}
+
+/* BODY TEXT */
+
+.reveal p,
+.reveal li {
+    font-size: 0.60em;
+    line-height: 1.3;
+    color: #d0d7e5;
+}
+
+.reveal strong {
+    color: #a78bfa;
+}
+
+.reveal p {
+    margin: 0.2em 0 0.3em;
+}
+
+.reveal ul {
+    display: inline-block;
+    text-align: left;
+    margin: 0.2em 0;
+}
+
+.reveal li {
+    margin-bottom: 0.15em;
+}
+
+/* CODE */
+
+.reveal pre {
+    width: 100%;
+    font-size: 0.55em;
+}
+
+.reveal code {
+    color: #c4b5fd;
+}
+
+/* NAVIGATION */
+
+.reveal .slide-number {
+    color: #a78bfa;
+}
+
+.reveal .progress {
+    color: #8b5cf6;
+}
+
+.reveal a {
+    color: #a78bfa;
+}
+
+/* SLIDE LAYOUT */
+
+.reveal .slides section {
+    font-size: 90%;
+    padding: 10px 0;
+    overflow: hidden;
+}
+
+.reveal .columns {
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.reveal .column {
+    min-width: 0;
+}
+
+/* IMAGES */
+
+.reveal section img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border: none;
+    border-radius: 12px;
+    object-fit: contain;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* SPECIFIC IMAGE SIZES */
+
+.reveal img.concept-image {
+    width: 100%;
+    height: 230px;
+    max-height: 230px;
+    margin-top: 8px;
+}
+
+.reveal img.product-image {
+    width: 100%;
+    height: 205px;
+    max-height: 205px;
+    margin-top: 6px;
+}
+
+.reveal img.code-image {
+    width: 100%;
+    height: 190px;
+    max-height: 190px;
+    margin-top: 6px;
+}
+
+.reveal .code-slide img {
+    max-height: 30vh;
+    width: 100%;
+}
+
+.reveal .website-structure .columns {
+    align-items: center;
+    gap: 35px;
+}
+
+.reveal .website-structure img {
+    width: 100%;
+    max-height: 48vh;
+}
+
+.reveal .digital-presence img {
+    width: 100%;
+    max-height: 34vh;
+    margin: 15px auto 0;
+}
+
+/* IMAGE SLIDE SPACING */
+
+.reveal .code-slide p,
+.reveal .website-structure p,
+.reveal .digital-presence p {
+    margin: 0.12em 0 0.18em;
+}
+
+.reveal .code-slide ul,
+.reveal .website-structure ul,
+.reveal .digital-presence ul {
+    margin: 0.1em 0 0.15em;
+}
+
+/* IMAGE CAPTIONS */
+
+.reveal figure,
+.reveal .quarto-figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.reveal figcaption,
+.reveal .quarto-figure figcaption {
+    width: 100%;
+    margin-top: 0.35em;
+    color: #a78bfa !important;
+    font-size: 0.65em !important;
+    font-weight: 700 !important;
+    text-align: center !important;
+}
