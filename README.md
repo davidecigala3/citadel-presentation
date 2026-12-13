@@ -66,13 +66,7 @@ The presentation was developed using the following tools and frameworks:
 
 ## How to View the Project
 
-The presentation is available online through the GitHub Pages link above.
-
-To render it locally, install Quarto, download or clone the repository, open a terminal in the project folder and run:
-
-```bash
-quarto render presentation.qmd
-```
+The presentation is available online through the GitHub Pages link: https://davidecigala3.github.io/citadel-presentation/.
 
 The generated HTML presentation can then be opened in a web browser.
 
