@@ -470,6 +470,31 @@ Developing CITADEL provided an opportunity to combine creative thinking with pra
 
 CITADEL demonstrates how technology, security and design can come together in a single digital project.
 
+---
+
+
+## 16. AI USAGE DISCLOSURE
+
+Artificial Intelligence tools were used as supporting resources during the development of this project.
+
+In particular, AI assisted with:
+- Brainstorming and content development.
+- Code writing, revision and troubleshooting.
+- The generation and refinement of visual assets.
+
+The final project structure, design choices, content selection, implementation and testing were reviewed and managed by the author.
+
+All final decisions and responsibility for the project remain with the author.
+
+---
+
+## THANK YOU {.thank-you-slide}
+
 **YOUR WORLD. YOUR SECURITY.**
 
-THANK YOU.
+CITADEL
+
+Smart Security Backpack
+
+Davide Cigala
+

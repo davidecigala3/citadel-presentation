@@ -192,3 +192,27 @@
     font-weight: 700 !important;
     text-align: center !important;
 }
+
+/* THANK YOU */
+.thank-you-slide {
+    text-align: center;
+}
+
+.thank-you-slide h2 {
+    font-size: 4em;
+    font-weight: 800;
+    letter-spacing: 5px;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+.thank-you-slide strong {
+    color: #a78bfa;
+    letter-spacing: 3px;
+}
+
+.thank-you-slide p {
+    color: #aab9d1;
+    letter-spacing: 2px;
+    margin-top: 20px;
+}
