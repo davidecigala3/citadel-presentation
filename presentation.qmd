@@ -1,3 +1,4 @@
+
 ---
 title: "CITADEL"
 subtitle: "THE FUTURE OF PERSONAL SECURITY"
@@ -69,11 +70,21 @@ CITADEL combines the practical function of a traditional backpack with a set of 
 ::: {.columns}
 
 ::: {.column width="50%"}
-![CITADEL concept](images/citadel-philosophy.jpg){.concept-image}
+
+<figure>
+<img src="images/citadel-philosophy.jpg" class="concept-image" alt="CITADEL product philosophy">
+<figcaption>CITADEL concept</figcaption>
+</figure>
+
 :::
 
 ::: {.column width="50%"}
-![CITADEL backpack in use](images/citadel-target.jpg){.concept-image}
+
+<figure>
+<img src="images/citadel-target.jpg" class="concept-image" alt="CITADEL backpack in use">
+<figcaption>CITADEL backpack in use</figcaption>
+</figure>
+
 :::
 
 :::
@@ -111,6 +122,7 @@ The collection includes two versions designed for different everyday needs.
 ::: {.columns}
 
 ::: {.column width="50%"}
+
 **CITADEL SMALL — €89.90**
 
 Compact Edition
@@ -118,9 +130,11 @@ Compact Edition
 - Compact dimensions.
 - Practical everyday organization.
 - Designed for essential belongings.
+
 :::
 
 ::: {.column width="50%"}
+
 **CITADEL LARGE — €119.90**
 
 Premium Edition
@@ -128,6 +142,7 @@ Premium Edition
 - Greater storage capacity.
 - Intelligent organization.
 - Maximum functionality.
+
 :::
 
 :::
@@ -138,12 +153,20 @@ Both models share the same focus on security, technology and design.
 
 ::: {.column width="50%"}
 
-![CITADEL Small backpack](images/citadel-small.jpg){.product-image}
+<figure>
+<img src="images/citadel-small.jpg" class="product-image" alt="CITADEL Small backpack">
+<figcaption>CITADEL Small backpack</figcaption>
+</figure>
+
 :::
 
 ::: {.column width="50%"}
 
-![CITADEL Large backpack](images/citadel-large.jpg){.product-image}
+<figure>
+<img src="images/citadel-large.jpg" class="product-image" alt="CITADEL Large backpack">
+<figcaption>CITADEL Large backpack</figcaption>
+</figure>
+
 :::
 
 :::
@@ -205,7 +228,10 @@ The navigation menu allows users to move directly between the sections.
 
 ::: {.column width="45%"}
 
-![CITADEL website preview](images/citadel-website.jpg){width="100%"}
+<figure>
+<img src="images/citadel-website.jpg" alt="CITADEL website preview" style="width: 100%;">
+<figcaption>CITADEL website preview</figcaption>
+</figure>
 
 :::
 
@@ -248,16 +274,20 @@ HTML (HyperText Markup Language) defines the structure and organization of the w
 ::: {.columns}
 
 ::: {.column width="50%"}
+
 - `<header>` — navigation area.
 - `<nav>` — website navigation.
 - `<main>` — main page content.
 - `<section>` — individual website sections.
+
 :::
 
 ::: {.column width="50%"}
+
 - `<article>` — feature and product cards.
 - `<form>` — contact form.
 - `<footer>` — final website information.
+
 :::
 
 :::
@@ -270,12 +300,20 @@ The website uses semantic HTML elements to organize content into clearly identif
 
 ::: {.column width="50%"}
 
-![HTML document structure](images/html-structure.png){.code-image}
+<figure>
+<img src="images/html-structure.png" class="code-image" alt="HTML document structure">
+<figcaption>HTML document structure</figcaption>
+</figure>
+
 :::
 
 ::: {.column width="50%"}
 
-![HTML navigation and semantic structure](images/html-navigation.png){.code-image}
+<figure>
+<img src="images/html-navigation.png" class="code-image" alt="HTML navigation and semantic structure">
+<figcaption>HTML navigation and semantic structure</figcaption>
+</figure>
+
 :::
 
 :::
@@ -293,14 +331,18 @@ CSS (Cascading Style Sheets) controls the appearance and layout of the website.
 ::: {.columns}
 
 ::: {.column width="50%"}
+
 - Flexbox for navigation and alignment.
 - CSS Grid for feature cards and product layouts.
 - Custom colours and typography.
+
 :::
 
 ::: {.column width="50%"}
+
 - Hover effects and transitions.
 - Responsive media queries.
+
 :::
 
 :::
@@ -313,12 +355,20 @@ Create a consistent visual experience combining dark backgrounds, purple accents
 
 ::: {.column width="50%"}
 
-![CSS layout and visual identity](images/css-layout.png){.code-image}
+<figure>
+<img src="images/css-layout.png" class="code-image" alt="CSS layout and visual identity">
+<figcaption>CSS layout and visual identity</figcaption>
+</figure>
+
 :::
 
 ::: {.column width="50%"}
 
-![CSS responsive design](images/css-responsive.png){.code-image}
+<figure>
+<img src="images/css-responsive.png" class="code-image" alt="CSS responsive design">
+<figcaption>CSS responsive design</figcaption>
+</figure>
+
 :::
 
 :::
@@ -351,12 +401,20 @@ JavaScript connects user actions with the corresponding website behaviour.
 
 ::: {.column width="50%"}
 
-![JavaScript mobile navigation](images/js-navigation.png){width="100%"}
+<figure>
+<img src="images/js-navigation.png" alt="JavaScript mobile navigation" style="width: 100%;">
+<figcaption>JavaScript mobile navigation</figcaption>
+</figure>
+
 :::
 
 ::: {.column width="50%"}
 
-![JavaScript contact form](images/js-form.png){width="100%"}
+<figure>
+<img src="images/js-form.png" alt="JavaScript contact form" style="width: 100%;">
+<figcaption>JavaScript contact form</figcaption>
+</figure>
+
 :::
 
 :::
@@ -441,7 +499,10 @@ The current website provides the foundation for a broader digital presence.
 
 ::: {.column width="45%"}
 
-![CITADEL social media presence](images/citadel-social.jpg){width="100%"}
+<figure>
+<img src="images/citadel-social.jpg" alt="CITADEL social media presence" style="width: 100%;">
+<figcaption>CITADEL social media presence</figcaption>
+</figure>
 
 :::
 
@@ -472,7 +533,6 @@ CITADEL demonstrates how technology, security and design can come together in a 
 
 ---
 
-
 ## 16. AI USAGE DISCLOSURE
 
 Artificial Intelligence tools were used as supporting resources during the development of this project.
@@ -497,4 +557,3 @@ CITADEL
 Smart Security Backpack
 
 Davide Cigala
-
