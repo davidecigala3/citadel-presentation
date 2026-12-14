@@ -47,8 +47,7 @@ The author's contribution includes:
 Artificial Intelligence tools were used as support during the creation and refinement of the presentation.
 
 AI supported:
-- Developing and revising presentation code.
-- Writing and refining HTML and CSS.
+- Refining HTML and CSS.
 - Generating and adapting visual assets.
 - Reviewing the structure and consistency of the slides.
 - Identifying layout issues and suggesting improvements.
